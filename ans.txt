@@ -1,0 +1,4 @@
+what is 7 * 6 ? 
+#ifndef REVEL
+555
+#endif
