@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 	int main() {
-		printf("Hello from wsl !\n");
+		printf("Hello Braa !\n");
 		return 0;
 	}
