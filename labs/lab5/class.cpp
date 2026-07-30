@@ -8,10 +8,16 @@ class Car {
 		string brand;
 		int model;
 		string name;
+
 		Car(string x, int y, string z){
 			brand = x;
 			model = y;
 			name = z;
+		}
+		~Car(){
+			delete brand;
+			delete model;
+			delete name;
 		}
 };
 
